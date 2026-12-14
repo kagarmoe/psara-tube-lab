@@ -29,7 +29,7 @@
   "devDependencies": {
     "@fontsource/fira-mono": "^4.5.10",
     "@sveltejs/adapter-node": "^5.3.2",
-    "@sveltejs/kit": "^2.39.1",
+    "@sveltejs/kit": "^3.1.1",
     "@sveltejs/vite-plugin-svelte": "^4.0.4",
     "@tailwindcss/vite": "^4.1.4",
     "@types/node": "^22.15.0",
