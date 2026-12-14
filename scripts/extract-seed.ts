@@ -649,7 +649,7 @@ async function main() {
 	);
 	let basingMatchCount = 0;
 	for (const ref of tubeReferences) {
-		const matched = ref.basingCodes.some((code) =>
+		const matched = (ref.basingCodes ?? []).some((code) =>
 			availableBasingKeys.has(normalizeBasingLookupKey(code))
 		);
 		if (matched) basingMatchCount++;
