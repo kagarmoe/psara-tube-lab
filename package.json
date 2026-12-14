@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@fontsource/fira-mono": "^4.5.10",
-    "@sveltejs/adapter-node": "^5.3.2",
+    "@sveltejs/adapter-node": "^6.0.7",
     "@sveltejs/kit": "^3.1.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.1.4",
@@ -36,7 +36,7 @@
     "svelte": "^5.38.10",
     "svelte-check": "^4.3.1",
     "tailwindcss": "^4.1.4",
-    "typescript": "^5.9.2",
+    "typescript": "^6.0.3",
     "vite": "^8.4.3",
     "vitest": "^5.1.2"
   }
