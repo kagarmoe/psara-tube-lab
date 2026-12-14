@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "drizzle-kit": "^0.31.1",
-    "drizzle-orm": "^0.43.1",
+    "drizzle-orm": "^0.45.2",
     "exceljs": "^4.4.0",
     "fast-xml-parser": "^5.2.3",
     "jszip": "^3.10.1",
