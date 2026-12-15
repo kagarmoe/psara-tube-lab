@@ -1,0 +1,37 @@
+id: e637c96e-23a6-4103-9917-ebd71e0368f8
+name: psara-tube-lab-screenshots
+description: >-
+  Capture psara-tube-lab screenshots for UI changes into pr-screenshots/ (requires the postgres DB seeded and running).
+tags:
+  purpose: screenshots
+inputs:
+  properties:
+    shots:
+      type: string
+      default: ""
+      description: >-
+        Optional comma-separated surface names to capture (passed as SHOTS).
+        Empty captures every configured surface.
+jobs:
+  - name: capture
+    steps:
+      - name: capture
+        task:
+          type: model_method
+          modelIdOrName: browser-screenshots
+          methodName: capture
+          inputs:
+            filter: ${{ inputs.shots }}
+      - name: captured
+        dependsOn:
+          - step: capture
+            condition:
+              type: succeeded
+        task:
+          type: assert
+          expr: >-
+            data.latest("browser-screenshots", "capture").attributes.ok == true
+            && size(data.latest("browser-screenshots", "capture").attributes.images) > 0
+          message: >-
+            screenshot capture failed or produced no images in ${{ data.latest("browser-screenshots", "capture").attributes.outputDir }}
+version: 1
