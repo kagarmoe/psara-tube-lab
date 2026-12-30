@@ -9,3 +9,4 @@ datastore:
   path: .swamp/commits
   format: 3
 upgradedAt: "2026-12-29T11:13:31.261Z"
+extensionInstallPolicy: trusted
